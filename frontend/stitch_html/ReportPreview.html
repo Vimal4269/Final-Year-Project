@@ -1,0 +1,304 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Geist:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        @media print {
+            .no-print { display: none; }
+            .print-area { margin: 0; border: none; box-shadow: none; }
+        }
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: 2rem auto;
+            background: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#91d7ee",
+                        "on-surface-variant": "#3f484c",
+                        "inverse-on-surface": "#edf1f5",
+                        "surface-container-high": "#e4e9ed",
+                        "secondary-container": "#c7dfff",
+                        "primary-fixed-dim": "#8bd1e8",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#d1e4ff",
+                        "on-secondary-fixed": "#011d35",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#d6e3ff",
+                        "surface-container": "#eaeef2",
+                        "surface": "#f6fafe",
+                        "on-tertiary-container": "#b3cdff",
+                        "on-background": "#171c1f",
+                        "tertiary-container": "#0055a9",
+                        "surface-bright": "#f6fafe",
+                        "error-container": "#ffdad6",
+                        "secondary": "#49607c",
+                        "on-primary-fixed-variant": "#004e5f",
+                        "surface-tint": "#13677b",
+                        "primary": "#004655",
+                        "on-tertiary-fixed": "#001b3e",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#001f27",
+                        "on-secondary-container": "#4b637e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#dfe3e7",
+                        "outline-variant": "#bfc8cc",
+                        "inverse-primary": "#8bd1e8",
+                        "surface-container-low": "#f0f4f8",
+                        "on-error-container": "#93000a",
+                        "background": "#f6fafe",
+                        "on-secondary-fixed-variant": "#314863",
+                        "secondary-fixed-dim": "#b0c9e8",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#171c1f",
+                        "tertiary-fixed-dim": "#aac7ff",
+                        "outline": "#6f797c",
+                        "tertiary": "#003e7f",
+                        "surface-dim": "#d6dade",
+                        "surface-variant": "#dfe3e7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#00468d",
+                        "primary-container": "#005f73",
+                        "primary-fixed": "#b2ebff",
+                        "inverse-surface": "#2c3134"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "sidebar-width": "240px",
+                        "gutter": "16px",
+                        "stack-default": "16px",
+                        "stack-compact": "8px",
+                        "margin-page": "24px",
+                        "toolbar-height": "48px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Geist"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "mono-data": ["Geist"],
+                        "body-sm": ["Inter"],
+                        "body-base": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "display-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "mono-data": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.bottom-1{bottom:0.25rem}.bottom-4{bottom:1rem}.bottom-8{bottom:2rem}.left-0{left:0px}.left-4{left:1rem}.right-4{right:1rem}.right-8{right:2rem}.top-0{top:0px}.top-4{top:1rem}.z-10{z-index:10}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-8{margin-bottom:2rem}.ml-4{margin-left:1rem}.ml-\[240px\]{margin-left:240px}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.h-1{height:0.25rem}.h-16{height:4rem}.h-\[320px\]{height:320px}.h-full{height:100%}.h-toolbar-height{height:48px}.min-h-\[884px\]{min-height:884px}.w-1\/3{width:33.333333%}.w-2\/3{width:66.666667%}.w-64{width:16rem}.w-\[240px\]{width:240px}.w-\[98\.4\%\]{width:98.4%}.w-full{width:100%}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-stack-default{gap:16px}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.125rem}.rounded-full{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l{border-left-width:1px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-on-surface{--tw-border-opacity:1;border-color:rgb(23 28 31 / var(--tw-border-opacity, 1))}.border-outline{--tw-border-opacity:1;border-color:rgb(111 121 124 / var(--tw-border-opacity, 1))}.border-outline-variant{--tw-border-opacity:1;border-color:rgb(191 200 204 / var(--tw-border-opacity, 1))}.border-primary{--tw-border-opacity:1;border-color:rgb(0 70 85 / var(--tw-border-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-inverse-surface{--tw-bg-opacity:1;background-color:rgb(44 49 52 / var(--tw-bg-opacity, 1))}.bg-on-background{--tw-bg-opacity:1;background-color:rgb(23 28 31 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(0 70 85 / var(--tw-bg-opacity, 1))}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(0 95 115 / var(--tw-bg-opacity, 1))}.bg-secondary-container{--tw-bg-opacity:1;background-color:rgb(199 223 255 / var(--tw-bg-opacity, 1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(246 250 254 / var(--tw-bg-opacity, 1))}.bg-surface-container-high{--tw-bg-opacity:1;background-color:rgb(228 233 237 / var(--tw-bg-opacity, 1))}.bg-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(223 227 231 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(240 244 248 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.object-cover{object-fit:cover}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-margin-page{padding-left:24px;padding-right:24px}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-margin-page{padding-top:24px;padding-bottom:24px}.pb-2{padding-bottom:0.5rem}.pb-6{padding-bottom:1.5rem}.pl-4{padding-left:1rem}.pl-6{padding-left:1.5rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-right{text-align:right}.font-body-base{font-family:Inter}.font-body-sm{font-family:Inter}.font-headline-md{font-family:Inter}.font-label-caps{font-family:Geist}.font-mono-data{font-family:Geist}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[18px\]{font-size:18px}.text-body-base{font-size:14px;line-height:20px;font-weight:400}.text-body-sm{font-size:12px;line-height:18px;font-weight:400}.text-headline-md{font-size:20px;line-height:28px;font-weight:600}.text-label-caps{font-size:11px;line-height:16px;letter-spacing:0.05em;font-weight:600}.text-mono-data{font-size:13px;line-height:18px;font-weight:400}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.uppercase{text-transform:uppercase}.italic{font-style:italic}.tracking-widest{letter-spacing:0.1em}.text-inverse-on-surface{--tw-text-opacity:1;color:rgb(237 241 245 / var(--tw-text-opacity, 1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-on-primary-container{--tw-text-opacity:1;color:rgb(145 215 238 / var(--tw-text-opacity, 1))}.text-on-secondary-container{--tw-text-opacity:1;color:rgb(75 99 126 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(23 28 31 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(63 72 76 / var(--tw-text-opacity, 1))}.text-on-surface\/80{color:rgb(23 28 31 / 0.8)}.text-outline{--tw-text-opacity:1;color:rgb(111 121 124 / var(--tw-text-opacity, 1))}.text-outline-variant{--tw-text-opacity:1;color:rgb(191 200 204 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(0 70 85 / var(--tw-text-opacity, 1))}.text-primary-fixed-dim{--tw-text-opacity:1;color:rgb(139 209 232 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-80{opacity:0.8}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:bg-surface-container-high:hover{--tw-bg-opacity:1;background-color:rgb(228 233 237 / var(--tw-bg-opacity, 1))}.hover\:bg-surface-container-highest:hover{--tw-bg-opacity:1;background-color:rgb(223 227 231 / var(--tw-bg-opacity, 1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(23 28 31 / var(--tw-text-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(0 70 85 / var(--tw-text-opacity, 1))}.active\:opacity-80:active{opacity:0.8}</style></head>
+<body class="bg-surface-container-low font-body-base text-on-surface antialiased min-h-[884px]" data-stitch-vh="min-h-[884px]===min-h-screen" data-mode="connect">
+<!-- SIDEBAR NAV (Immutable from JSON) -->
+<aside class="no-print bg-inverse-surface flex flex-col h-full w-[240px] py-margin-page gap-stack-default fixed left-0 top-0 border-r border-outline-variant">
+<div class="px-6 mb-8">
+<h1 class="font-headline-md text-headline-md font-bold text-inverse-on-surface">DOI·AI</h1>
+<p class="font-body-sm text-body-sm text-outline-variant">Histopathology AI</p>
+</div>
+<nav class="flex flex-col">
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-body-base text-body-base">Home</span>
+</a>
+<a class="flex items-center gap-stack-default bg-surface-container-highest text-primary border-l-4 border-primary p-3 px-6" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-body-base text-body-base">History</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="biotech">biotech</span>
+<span class="font-body-base text-body-base">Calibration</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+<span class="font-body-base text-body-base">Batch</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-base text-body-base">Settings</span>
+</a>
+</nav>
+</aside>
+<!-- MAIN WRAPPER -->
+<div class="ml-[240px] flex flex-col min-h-[884px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+<!-- TOP APP BAR (Immutable from JSON) -->
+<header class="no-print bg-surface flex justify-between items-center w-full px-margin-page h-toolbar-height border-b border-outline-variant sticky top-0 z-10">
+<div class="flex items-center gap-6">
+<span class="font-headline-md text-headline-md font-extrabold text-on-surface">DOI·AI</span>
+<div class="flex items-center gap-4 border-l border-outline-variant pl-6">
+<span class="font-label-caps text-label-caps text-on-surface-variant">ID: PT-8829</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Slide: H-2024-X</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Mag: 40x</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-4 py-1.5 bg-primary text-on-primary font-label-caps text-label-caps rounded flex items-center gap-2 active:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[18px]" data-icon="print">print</span>
+                    Print
+                </button>
+<button class="px-4 py-1.5 border border-primary text-primary font-label-caps text-label-caps rounded flex items-center gap-2 hover:bg-surface-container-highest active:opacity-80 transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="picture_as_pdf">picture_as_pdf</span>
+                    Export PDF
+                </button>
+<div class="flex items-center gap-2 ml-4 border-l border-outline-variant pl-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="report">report</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="settings_brightness">settings_brightness</span>
+</div>
+</div>
+</header>
+<!-- REPORT CANVAS -->
+<main class="flex-1 overflow-y-auto p-8">
+<div class="a4-page print-area">
+<!-- Hospital Header -->
+<div class="flex justify-between items-start border-b-2 border-on-surface pb-6 mb-8">
+<div>
+<h2 class="font-headline-md text-headline-md font-extrabold uppercase">Metropolitan Pathology Institute</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Diagnostic Pathology Division · Oncology Annex</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1200 Medical Center Drive, West Wing</p>
+</div>
+<div class="text-right">
+<div class="font-mono-data text-mono-data bg-surface-container-highest px-3 py-1 mb-2">FINAL REPORT: #RPT-4491-02</div>
+<p class="font-body-sm text-body-sm">Date: October 24, 2024</p>
+</div>
+</div>
+<!-- Patient Metadata Grid -->
+<div class="grid grid-cols-3 gap-6 mb-8 border border-outline-variant p-4 bg-surface-container-low">
+<div>
+<label class="font-label-caps text-label-caps text-outline uppercase block mb-1">Patient Name</label>
+<span class="font-body-base text-body-base font-bold">Jonathan Harker</span>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-outline uppercase block mb-1">Patient ID</label>
+<span class="font-mono-data text-mono-data">PT-8829</span>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-outline uppercase block mb-1">Date of Birth</label>
+<span class="font-body-base text-body-base">05/12/1978 (46Y)</span>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-outline uppercase block mb-1">Accession #</label>
+<span class="font-mono-data text-mono-data">H-2024-X-901</span>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-outline uppercase block mb-1">Specimen Type</label>
+<span class="font-body-base text-body-base">Oral Squamous Cell Carcinoma</span>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-outline uppercase block mb-1">Ordering Physician</label>
+<span class="font-body-base text-body-base">Dr. Abraham Van Helsing</span>
+</div>
+</div>
+<!-- AI Analysis & Image -->
+<div class="mb-8">
+<h3 class="font-headline-md text-headline-md mb-4 border-b border-outline-variant pb-2">Depth of Invasion (DOI) Analysis</h3>
+<div class="flex gap-6">
+<div class="w-2/3">
+<div class="relative group">
+<img alt="Pathology Slide" class="w-full h-[320px] object-cover border border-outline" data-alt="A high-magnification histopathology slide of H&amp;E stained tissue showing oral squamous cell carcinoma. A sharp, high-contrast cyan digital line is superimposed on the tissue, precisely measuring the depth of invasion from the basement membrane into the underlying stroma. The image is crisp and professional, showcasing deep pink and purple cellular structures under cold, laboratory-grade lighting. The aesthetic is clinical and data-driven, highlighting microscopic precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxgTvb112FpCVLhdHyDoJWfREiwJtZfVho_aXhbFnFfyJ9z-blYpW8QhExfcm-5OlzDnK9je9MIy86TbxLF1Agmyu_-R95cp-dEDy8SYvYCm0greMUvkMvSnNo9kYuCkmuOwDsyCT4It4YrWRGctExIxJvOGtUp5gVEWu6ZOxDYiR5BGzxT4ChP4-v84-B4sNI10g9tgbzvB5nvr2vs9kA0j1c6ICeD6NHa7PulWoQj-Nzi50-3Sa8xe6Xz_FYHzlUFUstdTOZbcIH">
+<div class="absolute top-4 left-4 bg-black/60 text-white px-2 py-1 font-mono-data text-[10px] uppercase tracking-widest backdrop-blur-sm">
+                                    Annotated H&amp;E Slide - 40x
+                                </div>
+<div class="absolute bottom-4 right-4 bg-white/90 border border-primary text-primary px-4 py-2 font-headline-md text-headline-md font-bold shadow-lg">
+                                    4.82mm
+                                </div>
+</div>
+</div>
+<div class="w-1/3 flex flex-col gap-4">
+<div class="bg-primary-container p-4 rounded text-on-primary-container">
+<label class="font-label-caps text-label-caps block mb-1 opacity-80">Calculated DOI Value</label>
+<div class="text-3xl font-extrabold">4.82mm</div>
+</div>
+<div class="bg-surface-container-high p-4 border border-outline-variant">
+<label class="font-label-caps text-label-caps block mb-1 text-on-surface-variant uppercase">Analysis Confidence</label>
+<div class="text-xl font-bold text-on-surface">98.4%</div>
+<div class="w-full bg-surface-container-highest h-1 mt-2">
+<div class="bg-primary h-full w-[98.4%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- AJCC Staging Table -->
+<div class="mb-8">
+<h3 class="font-headline-md text-headline-md mb-4 border-b border-outline-variant pb-2">AJCC TNM Staging (8th Edition)</h3>
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-surface-container-highest text-left">
+<th class="p-3 font-label-caps text-label-caps uppercase text-on-surface">Category</th>
+<th class="p-3 font-label-caps text-label-caps uppercase text-on-surface">Stage</th>
+<th class="p-3 font-label-caps text-label-caps uppercase text-on-surface">Description / Findings</th>
+</tr>
+</thead>
+<tbody class="font-body-base">
+<tr class="border-b border-outline-variant">
+<td class="p-3 font-bold">Clinical Tumor</td>
+<td class="p-3"><span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-xs font-bold uppercase">cT1</span></td>
+<td class="p-3">Tumor size ≤ 2 cm, depth of invasion ≤ 5 mm</td>
+</tr>
+<tr class="border-b border-outline-variant">
+<td class="p-3 font-bold">Pathologic Tumor</td>
+<td class="p-3"><span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-xs font-bold uppercase">pT2</span></td>
+<td class="p-3">Tumor size ≤ 2 cm, DOI &gt; 5 mm and ≤ 10 mm (Revised via AI-DOI)</td>
+</tr>
+<tr class="border-b border-outline-variant">
+<td class="p-3 font-bold">Regional Nodes</td>
+<td class="p-3"><span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded text-xs font-bold uppercase">pN0</span></td>
+<td class="p-3">No regional lymph node metastasis</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pathologist Signature -->
+<div class="mt-16 pt-8 border-t border-outline-variant flex justify-between">
+<div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Generated by DOI·AI Diagnostic Engine v2.1.4</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Validated against standard microscopic calibration.</p>
+</div>
+<div class="w-64">
+<div class="h-16 border-b border-on-surface relative mb-2">
+<!-- Placeholder for digital signature -->
+<div class="absolute bottom-1 italic font-serif text-2xl text-on-surface/80">Dr. Seward</div>
+</div>
+<p class="font-body-base font-bold text-on-surface">Dr. John Seward, MD, PhD</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Consultant Pathologist</p>
+</div>
+</div>
+</div>
+<!-- Floating Preview Status -->
+<div class="no-print fixed bottom-8 right-8 flex items-center gap-4">
+<div class="bg-on-background text-on-primary rounded-full px-6 py-3 shadow-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed-dim" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-caps text-label-caps">Ready for Certification</span>
+</div>
+</div>
+</main>
+</div>
+</body></html>

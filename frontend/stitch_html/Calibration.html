@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DOI·AI | Calibration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Geist:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#91d7ee",
+                        "on-surface-variant": "#3f484c",
+                        "inverse-on-surface": "#edf1f5",
+                        "surface-container-high": "#e4e9ed",
+                        "secondary-container": "#c7dfff",
+                        "primary-fixed-dim": "#8bd1e8",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#d1e4ff",
+                        "on-secondary-fixed": "#011d35",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#d6e3ff",
+                        "surface-container": "#eaeef2",
+                        "surface": "#f6fafe",
+                        "on-tertiary-container": "#b3cdff",
+                        "on-background": "#171c1f",
+                        "tertiary-container": "#0055a9",
+                        "surface-bright": "#f6fafe",
+                        "error-container": "#ffdad6",
+                        "secondary": "#49607c",
+                        "on-primary-fixed-variant": "#004e5f",
+                        "surface-tint": "#13677b",
+                        "primary": "#004655",
+                        "on-tertiary-fixed": "#001b3e",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#001f27",
+                        "on-secondary-container": "#4b637e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#dfe3e7",
+                        "outline-variant": "#bfc8cc",
+                        "inverse-primary": "#8bd1e8",
+                        "surface-container-low": "#f0f4f8",
+                        "on-error-container": "#93000a",
+                        "background": "#f6fafe",
+                        "on-secondary-fixed-variant": "#314863",
+                        "secondary-fixed-dim": "#b0c9e8",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#171c1f",
+                        "tertiary-fixed-dim": "#aac7ff",
+                        "outline": "#6f797c",
+                        "tertiary": "#003e7f",
+                        "surface-dim": "#d6dade",
+                        "surface-variant": "#dfe3e7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#00468d",
+                        "primary-container": "#005f73",
+                        "primary-fixed": "#b2ebff",
+                        "inverse-surface": "#2c3134"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "sidebar-width": "240px",
+                        "gutter": "16px",
+                        "stack-default": "16px",
+                        "stack-compact": "8px",
+                        "margin-page": "24px",
+                        "toolbar-height": "48px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Geist"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "mono-data": ["Geist"],
+                        "body-sm": ["Inter"],
+                        "body-base": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "display-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "mono-data": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #F0F4F8;
+            margin: 0;
+            overflow: hidden;
+        }
+        .caliper-cyan { color: #00E5FF; }
+        .caliper-line { border-color: #00E5FF; box-shadow: 0 0 8px rgba(0, 229, 255, 0.4); }
+    </style>
+</head>
+<body class="font-body-base text-on-surface">
+<!-- Side Navigation Bar -->
+<nav class="fixed left-0 top-0 h-full w-[240px] bg-inverse-surface border-r border-outline flex flex-col py-margin-page gap-stack-default z-50">
+<div class="px-6 mb-8">
+<h1 class="font-headline-md text-headline-md font-bold text-inverse-on-surface">DOI·AI</h1>
+<p class="font-body-sm text-body-sm text-outline-variant opacity-70">Histopathology AI</p>
+</div>
+<div class="flex flex-col">
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-body-base text-body-base">Home</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-body-base text-body-base">History</span>
+</a>
+<!-- Active Tab: Calibration -->
+<a class="flex items-center gap-stack-default bg-surface-container-highest text-primary border-l-4 border-primary p-3 px-6" href="#">
+<span class="material-symbols-outlined" data-icon="biotech">biotech</span>
+<span class="font-body-base text-body-base font-bold">Calibration</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+<span class="font-body-base text-body-base">Batch</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-6 hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-base text-body-base">Settings</span>
+</a>
+</div>
+<div class="mt-auto px-6 flex items-center gap-3 border-t border-outline-variant pt-6">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold text-xs">
+                PP
+            </div>
+<div class="overflow-hidden">
+<p class="text-xs font-bold text-inverse-on-surface truncate">Dr. Pathologist</p>
+<p class="text-[10px] text-outline-variant truncate">Lead Analyst</p>
+</div>
+</div>
+</nav>
+<!-- Top App Bar -->
+<header class="fixed top-0 left-[240px] w-[calc(100%-240px)] h-toolbar-height bg-surface border-b border-outline-variant flex justify-between items-center px-margin-page z-40">
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-label-caps text-on-surface-variant">ID: PT-8829</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Slide: H-2024-X</span>
+<span class="font-label-caps text-label-caps text-primary font-bold border-b-2 border-primary pb-1">Mag: 40x</span>
+</div>
+<div class="flex items-center gap-gutter">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="report">report</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="settings_brightness">settings_brightness</span>
+</div>
+<div class="h-6 w-px bg-outline-variant"></div>
+<button class="px-4 py-1.5 bg-surface-container text-primary font-bold text-xs uppercase tracking-wider rounded border border-outline-variant hover:bg-surface-container-high transition-colors">Run AI</button>
+<button class="px-4 py-1.5 bg-primary text-white font-bold text-xs uppercase tracking-wider rounded hover:opacity-90 transition-opacity">Capture</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-[240px] mt-toolbar-height h-[calc(100vh-48px)] flex">
+<!-- Live Feed Workspace (Fluid) -->
+<section class="flex-grow bg-background p-margin-page flex flex-col gap-gutter overflow-hidden">
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Live Calibration Feed</h2>
+</div>
+<div class="flex items-center gap-2 bg-surface px-3 py-1 rounded border border-outline-variant">
+<span class="material-symbols-outlined text-sm text-outline" data-icon="straighten">straighten</span>
+<span class="font-mono-data text-mono-data text-primary font-bold">Current Scale Factor: 3.968 px/µm</span>
+</div>
+</div>
+<!-- Calibration Feed Container -->
+<div class="relative flex-grow bg-black rounded-lg border border-outline-variant overflow-hidden shadow-inner group">
+<!-- Mock Calibration Slide Image -->
+<div class="absolute inset-0 opacity-80 mix-blend-screen bg-[url('https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&amp;w=2000&amp;auto=format&amp;fit=crop')] bg-cover bg-center" data-alt="A high-resolution microscopic view of a calibration stage micrometer with precise chrome-on-glass markings. The image has a clean, scientific laboratory aesthetic with subtle monochromatic tones. Sharp vertical and horizontal lines are visible against a translucent background, illuminated by bright, even medical-grade lighting. The mood is clinical and high-precision.">
+</div>
+<!-- Overlay Grid (Subtle) -->
+<div class="absolute inset-0 pointer-events-none opacity-10" style="background-image: linear-gradient(#ffffff 1px, transparent 1px), linear-gradient(90deg, #ffffff 1px, transparent 1px); background-size: 40px 40px;"></div>
+<!-- Digital Calipers (Cyan) -->
+<!-- Horizontal C2 -->
+<div class="absolute top-1/2 left-1/4 right-1/4 h-[2px] bg-[#00E5FF] shadow-[0_0_8px_rgba(0,229,255,0.6)] caliper-line">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-0.5 h-12 bg-[#00E5FF]"></div>
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-0.5 h-12 bg-[#00E5FF]"></div>
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-black/80 text-[#00E5FF] px-2 py-0.5 rounded text-[10px] font-mono-data font-bold">C2: 500.00 µm</div>
+</div>
+<!-- Vertical C1 -->
+<div class="absolute left-1/2 top-[20%] bottom-[20%] w-[2px] bg-[#00E5FF] shadow-[0_0_8px_rgba(0,229,255,0.6)] caliper-line">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 h-0.5 w-12 bg-[#00E5FF]"></div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 w-12 bg-[#00E5FF]"></div>
+<div class="absolute top-1/2 -right-16 -translate-y-1/2 bg-black/80 text-[#00E5FF] px-2 py-0.5 rounded text-[10px] font-mono-data font-bold rotate-90">C1: 1000.00 µm</div>
+</div>
+<!-- Viewport Controls (Overlay) -->
+<div class="absolute bottom-4 left-4 flex gap-2">
+<button class="w-8 h-8 bg-black/60 rounded flex items-center justify-center text-white hover:bg-black/80 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="zoom_in">zoom_in</span>
+</button>
+<button class="w-8 h-8 bg-black/60 rounded flex items-center justify-center text-white hover:bg-black/80 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="zoom_out">zoom_out</span>
+</button>
+<button class="w-8 h-8 bg-black/60 rounded flex items-center justify-center text-white hover:bg-black/80 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="fit_screen">fit_screen</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Right Tool Panel (Fixed Width) -->
+<aside class="w-[360px] bg-white border-l border-outline-variant flex flex-col">
+<!-- Header -->
+<div class="p-6 border-b border-outline-variant">
+<h3 class="font-label-caps text-label-caps text-outline uppercase">Calibration Parameters</h3>
+</div>
+<div class="p-6 flex flex-col gap-8 overflow-y-auto">
+<!-- Objective Selector -->
+<div class="flex flex-col gap-3">
+<label class="font-body-sm text-body-sm text-on-surface-variant font-semibold">Objective Lens Selector</label>
+<div class="grid grid-cols-4 gap-2">
+<button class="py-2 border border-outline-variant rounded text-xs font-bold hover:bg-surface-container transition-colors">4x</button>
+<button class="py-2 border border-outline-variant rounded text-xs font-bold hover:bg-surface-container transition-colors">10x</button>
+<button class="py-2 border-2 border-primary bg-primary-container text-primary rounded text-xs font-bold">40x</button>
+<button class="py-2 border border-outline-variant rounded text-xs font-bold hover:bg-surface-container transition-colors">100x</button>
+</div>
+</div>
+<!-- Micrometer Dropdown -->
+<div class="flex flex-col gap-2">
+<label class="font-body-sm text-body-sm text-on-surface-variant font-semibold">Target Micrometer</label>
+<div class="relative">
+<select class="w-full bg-surface border border-outline-variant rounded p-2 text-sm font-body-base appearance-none focus:outline-none focus:border-primary">
+<option>Stage Micrometer (1.0mm/0.01mm)</option>
+<option>Custom Reticle Pattern A</option>
+<option>Precision NIST Grid</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-outline" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Pixel Pitch Inputs -->
+<div class="flex flex-col gap-3">
+<label class="font-body-sm text-body-sm text-on-surface-variant font-semibold">Sensor Pixel Pitch (µm)</label>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] text-outline font-bold uppercase">X-Axis</span>
+<input class="w-full bg-surface border border-outline-variant rounded p-2 text-sm font-mono-data focus:ring-0 focus:border-primary" type="text" value="3.45"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[10px] text-outline font-bold uppercase">Y-Axis</span>
+<input class="w-full bg-surface border border-outline-variant rounded p-2 text-sm font-mono-data focus:ring-0 focus:border-primary" type="text" value="3.45"/>
+</div>
+</div>
+</div>
+<!-- Workflow Checklist -->
+<div class="flex flex-col gap-3">
+<label class="font-body-sm text-body-sm text-on-surface-variant font-semibold">Calibration Workflow</label>
+<div class="flex flex-col gap-stack-compact">
+<div class="flex items-center gap-3 p-3 bg-surface rounded-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" data-weight="fill">check_circle</span>
+<span class="text-xs text-on-surface">Align micrometer grid to viewport axes</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-surface rounded-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" data-weight="fill">check_circle</span>
+<span class="text-xs text-on-surface">Adjust vertical C1 calipers</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-primary-container/10 rounded-lg border border-primary/20">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="radio_button_checked">radio_button_checked</span>
+<span class="text-xs text-primary font-semibold">Verify horizontal C2 alignment</span>
+</div>
+<div class="flex items-center gap-3 p-3 opacity-40">
+<span class="material-symbols-outlined text-outline text-lg" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+<span class="text-xs text-on-surface">Finalize and commit scale factor</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="mt-auto p-6 bg-surface-container-low border-t border-outline-variant flex flex-col gap-4">
+<div class="flex justify-between items-end">
+<div>
+<p class="text-[10px] text-outline font-bold uppercase">Computed Scale</p>
+<p class="text-xl font-mono-data font-bold text-primary">3.968 <span class="text-xs font-normal">px/µm</span></p>
+</div>
+<button class="text-primary text-xs font-bold underline hover:no-underline">Reset Defaults</button>
+</div>
+<button class="w-full py-3 bg-primary text-white rounded font-bold text-sm tracking-wide shadow-sm hover:opacity-95 active:scale-[0.98] transition-all">
+                    Confirm Scale Factor
+                </button>
+</div>
+</aside>
+</main>
+</body></html>

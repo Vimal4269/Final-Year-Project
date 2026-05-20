@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Geist:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F0F4F8;
+            overflow: hidden;
+        }
+        .vignette-overlay {
+            background: radial-gradient(circle, rgba(0,0,0,0) 60%, rgba(0,0,0,0.1) 100%);
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.1); }
+        }
+        .pulse-indicator {
+            animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#91d7ee",
+                      "on-surface-variant": "#3f484c",
+                      "inverse-on-surface": "#edf1f5",
+                      "surface-container-high": "#e4e9ed",
+                      "secondary-container": "#c7dfff",
+                      "primary-fixed-dim": "#8bd1e8",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#d1e4ff",
+                      "on-secondary-fixed": "#011d35",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#d6e3ff",
+                      "surface-container": "#eaeef2",
+                      "surface": "#f6fafe",
+                      "on-tertiary-container": "#b3cdff",
+                      "on-background": "#171c1f",
+                      "tertiary-container": "#0055a9",
+                      "surface-bright": "#f6fafe",
+                      "error-container": "#ffdad6",
+                      "secondary": "#49607c",
+                      "on-primary-fixed-variant": "#004e5f",
+                      "surface-tint": "#13677b",
+                      "primary": "#004655",
+                      "on-tertiary-fixed": "#001b3e",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#001f27",
+                      "on-secondary-container": "#4b637e",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#dfe3e7",
+                      "outline-variant": "#bfc8cc",
+                      "inverse-primary": "#8bd1e8",
+                      "surface-container-low": "#f0f4f8",
+                      "on-error-container": "#93000a",
+                      "background": "#f6fafe",
+                      "on-secondary-fixed-variant": "#314863",
+                      "secondary-fixed-dim": "#b0c9e8",
+                      "on-tertiary": "#ffffff",
+                      "on-surface": "#171c1f",
+                      "tertiary-fixed-dim": "#aac7ff",
+                      "outline": "#6f797c",
+                      "tertiary": "#003e7f",
+                      "surface-dim": "#d6dade",
+                      "surface-variant": "#dfe3e7",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#00468d",
+                      "primary-container": "#005f73",
+                      "primary-fixed": "#b2ebff",
+                      "inverse-surface": "#2c3134"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "sidebar-width": "240px",
+                      "gutter": "16px",
+                      "stack-default": "16px",
+                      "stack-compact": "8px",
+                      "margin-page": "24px",
+                      "toolbar-height": "48px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Geist"],
+                      "headline-md": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "mono-data": ["Geist"],
+                      "body-sm": ["Inter"],
+                      "body-base": ["Inter"]
+              },
+              "fontSize": {
+                      "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "display-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "mono-data": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SIDE NAVIGATION BAR (Predicted Component) -->
+<nav class="fixed left-0 top-0 h-full w-[240px] flex flex-col py-margin-page gap-stack-default bg-inverse-surface border-r border-outline dark:border-outline-variant z-50">
+<div class="px-6 mb-8">
+<h1 class="font-headline-md text-headline-md font-bold text-inverse-on-surface">DOI·AI</h1>
+<p class="font-body-base text-body-base text-outline-variant opacity-70">Histopathology AI</p>
+</div>
+<div class="flex flex-col flex-1">
+<!-- Home (Active) -->
+<a class="flex items-center gap-stack-default bg-surface-container-highest text-primary border-l-4 border-primary p-3 px-6 transition-transform scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-body-base text-body-base font-semibold">Home</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface hover:bg-surface-container-high p-3 px-6 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-body-base text-body-base">History</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface hover:bg-surface-container-high p-3 px-6 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="biotech">biotech</span>
+<span class="font-body-base text-body-base">Calibration</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface hover:bg-surface-container-high p-3 px-6 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+<span class="font-body-base text-body-base">Batch</span>
+</a>
+<div class="mt-auto">
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface hover:bg-surface-container-high p-3 px-6 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-base text-body-base">Settings</span>
+</a>
+</div>
+</div>
+</nav>
+<!-- TOP APP BAR (Predicted Component) -->
+<header class="fixed top-0 right-0 h-toolbar-height flex justify-between items-center px-margin-page bg-surface border-b border-outline-variant ml-[240px] w-[calc(100%-240px)] z-40">
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-label-caps text-on-surface-variant px-3 py-1 bg-surface-container rounded border border-outline-variant">ID: PT-8829</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant px-3 py-1 bg-surface-container rounded border border-outline-variant">Slide: H-2024-X</span>
+<span class="font-label-caps text-label-caps text-primary font-bold border-b-2 border-primary pb-0.5">Mag: 40x</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-4 py-1.5 bg-primary text-on-primary font-label-caps text-label-caps rounded-lg active:opacity-80 transition-all">Capture</button>
+<button class="px-4 py-1.5 bg-secondary text-on-secondary font-label-caps text-label-caps rounded-lg active:opacity-80 transition-all">Run AI</button>
+<div class="flex items-center gap-2 border-l border-outline-variant pl-4 ml-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="report">report</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="settings_brightness">settings_brightness</span>
+<img alt="User Account" class="w-8 h-8 rounded-full border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhVz-Fp8Q8x2LLwqOKLqJgai6PtCq5Woq7w_A5VdhNJgSQ1z9_L61BxdcVJOiXdp6OCJCEj806Sm7WsNL54JcpYUEW-eYDkXK2EvtRiaYQ9-NYmIZQieiCIJg_ugTgi2tTaVo1jBirUIhYfp6Q-CmZr1dVXJ0EK2PxXLel4RyYj30H4PMAW-A2DOF8cOPEsiBXX8YPO1aept1QT86yHk9F1FVYK7XnwlveSqgfs901n14ImFGjQahp-cGBTdznumG9j7l6QxWVExsN"/>
+</div>
+</div>
+</header>
+<!-- MAIN WORKSPACE -->
+<main class="ml-[240px] mt-[48px] p-6 h-[calc(100vh-48px)] flex gap-6">
+<!-- CENTER CANVAS: Live Camera Feed -->
+<div class="flex-1 relative bg-black rounded-lg overflow-hidden border border-outline shadow-inner flex flex-col">
+<!-- Feed Content -->
+<div class="relative w-full h-full">
+<img class="w-full h-full object-cover opacity-90" data-alt="A highly detailed microscopic view of a human tissue biopsy stained with Hematoxylin and Eosin (H&amp;E). The slide shows intricate cellular structures with vibrant pink and deep purple hues across a smooth, high-resolution diagnostic plane. The lighting is crisp and even, simulating a professional laboratory digital scanner environment. The overall mood is clinical, precise, and technologically advanced, fitting a modern medical AI diagnostic interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm0DqfQTtwbi2mFL4hrJwBKtZ3_yTH9hQcPzhN3WXp5DH8k1y59J2JYvHVGxL2A9aHDSdjBDAXv_d3uZt98XqVN4Ot8yA8oz-1H_GOewo8nD_nu7iMxVDoJv3KBFTNJ1DG_GZKksWq2OH77gyfyXUh805cI8gxWUljkUgoYV73l3hF6j4svNrt5E0g7bCexsQdJZAth8NrxIWN4l-2_nW0GBJkGileHYyA17yakcywOA_ni1pPOcIS_TZRIukHGSKikYb84Cl9mlRc"/>
+<div class="absolute inset-0 vignette-overlay pointer-events-none"></div>
+<!-- Live Stats Overlay -->
+<div class="absolute top-4 left-4 flex gap-2">
+<div class="bg-black/60 backdrop-blur-md px-3 py-1 rounded-full border border-white/20 flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500 pulse-indicator"></div>
+<span class="font-mono-data text-mono-data text-white">60 FPS | 12ms | 37°C</span>
+</div>
+</div>
+<!-- Zoom Controls -->
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex flex-col gap-2">
+<button class="w-10 h-10 bg-white/90 hover:bg-white text-primary rounded shadow-lg flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+<div class="h-40 w-10 bg-white/20 backdrop-blur-md rounded border border-white/30 flex flex-col items-center py-2">
+<div class="flex-1 w-0.5 bg-white/50 rounded-full relative">
+<div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-4 h-1 bg-primary rounded"></div>
+</div>
+</div>
+<button class="w-10 h-10 bg-white/90 hover:bg-white text-primary rounded shadow-lg flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+</div>
+<!-- Center Crosshair Overlay -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="relative w-12 h-12">
+<div class="absolute top-1/2 left-0 w-4 h-[1px] bg-cyan-400"></div>
+<div class="absolute top-1/2 right-0 w-4 h-[1px] bg-cyan-400"></div>
+<div class="absolute top-0 left-1/2 w-[1px] h-4 bg-cyan-400"></div>
+<div class="absolute bottom-0 left-1/2 w-[1px] h-4 bg-cyan-400"></div>
+</div>
+</div>
+</div>
+<!-- CAPTURE ACTION (Bottom Center Anchor) -->
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-30">
+<button class="group relative px-12 py-4 bg-primary text-white rounded-xl shadow-2xl flex items-center gap-3 active:scale-95 transition-all overflow-hidden border border-primary-container">
+<div class="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform"></div>
+<span class="material-symbols-outlined text-2xl" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+<span class="font-headline-md text-headline-md tracking-wider">CAPTURE SLIDE</span>
+</button>
+</div>
+</div>
+<!-- RIGHT PANEL: Diagnostic Tools -->
+<aside class="w-80 flex flex-col gap-gutter shrink-0">
+<!-- DOI Status Card -->
+<div class="bg-surface-container-lowest border border-outline rounded-lg p-4">
+<div class="flex justify-between items-start mb-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">DOI Status</span>
+<span class="flex items-center gap-1.5 text-primary">
+<div class="w-2.5 h-2.5 rounded-full bg-primary pulse-indicator"></div>
+</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">AWAITING CAPTURE</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    Position the relevant region of interest within the central frame and adjust magnification to 40x for optimal AI analysis.
+                </p>
+</div>
+<!-- Magnification Selector -->
+<div class="bg-surface-container-lowest border border-outline rounded-lg p-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-4">Magnification</span>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2.5 bg-surface-container text-on-surface font-mono-data text-mono-data border border-outline-variant rounded hover:bg-surface-container-high transition-colors">4x</button>
+<button class="py-2.5 bg-surface-container text-on-surface font-mono-data text-mono-data border border-outline-variant rounded hover:bg-surface-container-high transition-colors">10x</button>
+<button class="py-2.5 bg-surface-container text-on-surface font-mono-data text-mono-data border border-outline-variant rounded hover:bg-surface-container-high transition-colors">20x</button>
+<button class="py-2.5 bg-primary text-on-primary font-mono-data text-mono-data border border-primary rounded shadow-md">40x</button>
+</div>
+</div>
+<!-- Last Result Card -->
+<div class="bg-surface-container-lowest border border-outline rounded-lg p-4">
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Last Result</span>
+<span class="font-mono-data text-[10px] text-outline">14:22:15</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<span class="block font-display-lg text-display-lg text-primary">6.2mm</span>
+<span class="text-body-sm text-outline-variant">Diameter / ROI</span>
+</div>
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded font-bold text-lg">
+                        T3
+                    </div>
+</div>
+</div>
+<!-- Hardware Status -->
+<div class="bg-surface-container-lowest border border-outline rounded-lg p-4 mt-auto">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-4">Hardware Status</span>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Illumination</span>
+<span class="font-mono-data text-mono-data text-primary">82%</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[82%]"></div>
+</div>
+<div class="flex justify-between items-center pt-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Stage Pos</span>
+<span class="font-mono-data text-mono-data text-on-surface">X:24.2 Y:11.5</span>
+</div>
+<div class="flex justify-between items-center pt-2 border-t border-outline-variant">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Autofocus</span>
+<span class="font-label-caps text-[10px] bg-green-100 text-green-700 px-2 py-0.5 rounded border border-green-200">READY</span>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<!-- BOTTOM STATUS BAR -->
+<footer class="fixed bottom-0 left-[240px] w-[calc(100%-240px)] h-8 bg-surface-container-low border-t border-outline-variant flex items-center justify-between px-margin-page z-40">
+<div class="flex items-center gap-4 text-outline text-[11px] font-mono-data">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> System Online</span>
+<span>|</span>
+<span>Camera: IDS-Peak-v2.1</span>
+<span>|</span>
+<span>Disk Space: 4.2TB Available</span>
+</div>
+<div class="flex items-center gap-4 text-outline text-[11px] font-mono-data">
+<span class="text-primary font-bold">Latency: 12ms</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="router">router</span> Local Link</span>
+</div>
+</footer>
+</body></html>

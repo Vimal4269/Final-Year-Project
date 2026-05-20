@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Geist:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#91d7ee",
+                    "on-surface-variant": "#3f484c",
+                    "inverse-on-surface": "#edf1f5",
+                    "surface-container-high": "#e4e9ed",
+                    "secondary-container": "#c7dfff",
+                    "primary-fixed-dim": "#8bd1e8",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#d1e4ff",
+                    "on-secondary-fixed": "#011d35",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#d6e3ff",
+                    "surface-container": "#eaeef2",
+                    "surface": "#f6fafe",
+                    "on-tertiary-container": "#b3cdff",
+                    "on-background": "#171c1f",
+                    "tertiary-container": "#0055a9",
+                    "surface-bright": "#f6fafe",
+                    "error-container": "#ffdad6",
+                    "secondary": "#49607c",
+                    "on-primary-fixed-variant": "#004e5f",
+                    "surface-tint": "#13677b",
+                    "primary": "#004655",
+                    "on-tertiary-fixed": "#001b3e",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#001f27",
+                    "on-secondary-container": "#4b637e",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#dfe3e7",
+                    "outline-variant": "#bfc8cc",
+                    "inverse-primary": "#8bd1e8",
+                    "surface-container-low": "#f0f4f8",
+                    "on-error-container": "#93000a",
+                    "background": "#f6fafe",
+                    "on-secondary-fixed-variant": "#314863",
+                    "secondary-fixed-dim": "#b0c9e8",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#171c1f",
+                    "tertiary-fixed-dim": "#aac7ff",
+                    "outline": "#6f797c",
+                    "tertiary": "#003e7f",
+                    "surface-dim": "#d6dade",
+                    "surface-variant": "#dfe3e7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#00468d",
+                    "primary-container": "#005f73",
+                    "primary-fixed": "#b2ebff",
+                    "inverse-surface": "#2c3134"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "sidebar-width": "240px",
+                    "gutter": "16px",
+                    "stack-default": "16px",
+                    "stack-compact": "8px",
+                    "margin-page": "24px",
+                    "toolbar-height": "48px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Geist"],
+                    "headline-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "mono-data": ["Geist"],
+                    "body-sm": ["Inter"],
+                    "body-base": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "display-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "mono-data": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "body-base": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            background-color: #F0F4F8;
+            font-family: 'Inter', sans-serif;
+        }
+        .sidebar-indicator {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #004655;
+        }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- SideNavBar (The Anchor) -->
+<nav class="fixed left-0 top-0 h-full w-[240px] bg-inverse-surface flex flex-col py-margin-page border-r border-outline dark:border-outline-variant z-50">
+<div class="px-margin-page mb-10">
+<h1 class="font-headline-md text-headline-md font-bold text-inverse-on-surface">DOI·AI</h1>
+<p class="font-body-sm text-body-sm text-outline-variant opacity-70">Histopathology AI</p>
+</div>
+<div class="flex flex-col gap-stack-compact">
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-margin-page transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-body-base text-body-base">Home</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-margin-page transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-body-base text-body-base">History</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-margin-page transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">biotech</span>
+<span class="font-body-base text-body-base">Calibration</span>
+</a>
+<a class="flex items-center gap-stack-default text-outline-variant hover:text-on-surface p-3 px-margin-page transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-body-base text-body-base">Batch</span>
+</a>
+<!-- Active State: Settings -->
+<a class="relative flex items-center gap-stack-default bg-surface-container-highest text-primary p-3 px-margin-page border-l-4 border-primary" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-base text-body-base font-bold">Settings</span>
+</a>
+</div>
+<div class="mt-auto px-margin-page flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-white font-bold text-xs">JP</div>
+<div class="overflow-hidden">
+<p class="font-label-caps text-label-caps text-inverse-on-surface truncate">J. PATHOLOGIST</p>
+<p class="font-body-sm text-body-sm text-outline-variant truncate">Senior Registrar</p>
+</div>
+</div>
+</nav>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-[240px] right-0 h-toolbar-height bg-surface border-b border-outline-variant flex justify-between items-center px-margin-page z-40">
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Current View</span>
+<span class="font-body-base text-body-base font-bold text-primary">System Settings</span>
+</div>
+<div class="h-4 w-[1px] bg-outline-variant"></div>
+<div class="flex gap-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant">ID: PT-8829</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Slide: H-2024-X</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">report</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">settings_brightness</span>
+<button class="bg-primary text-white px-4 py-1.5 font-label-caps text-label-caps rounded-sm active:scale-95 transition-transform">Run AI</button>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="ml-[240px] pt-toolbar-height min-h-screen">
+<div class="p-margin-page max-w-6xl mx-auto">
+<header class="mb-8">
+<h2 class="font-display-lg text-display-lg text-on-surface mb-1">Configuration</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">Manage diagnostic environment parameters and local system defaults.</p>
+</header>
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Profile Section -->
+<section class="col-span-12 lg:col-span-8 bg-white border border-outline-variant p-6 rounded-sm shadow-sm">
+<div class="flex items-start gap-6 mb-6">
+<div class="w-24 h-24 bg-surface-container-highest rounded-sm overflow-hidden flex-shrink-0">
+<img alt="Pathologist Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a middle-aged male pathologist wearing a crisp white medical coat and a subtle stethoscope. He has a calm, confident expression, set against a clean, softly lit clinical office background. The lighting is bright and professional, adhering to a minimalist, high-contrast medical aesthetic with a cool-toned color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHrANYsuxEUBcn1n8Z-YExJtdtKvaZX-IiBkOYZNkGF1i3aGs3XpjQpQNAfsrV7XwzA-7kE0UZMFjzr4uxexESo-6uJkpx0cJBw6CmtfAKRkDKdhjMs57KMVgjXJ9s42iIAVMTdx9SAwmBCu4OcgvFHmwtPx-6xbsGawIXw3T7B4CWnnHSejVNr1PHPeMXcME6sNu6KsH9z_-fDnfA_j-AD6qPnJVY2NEM5cs-Yd3_SviMBjZih17L0iUvJfMj0QZ-jPxpLPrRKuUW"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Dr. Julian Pierce</h3>
+<p class="font-body-base text-body-base text-primary font-medium">Chief Histopathologist</p>
+</div>
+<span class="bg-surface-container-high px-2 py-1 font-mono-data text-mono-data text-on-surface-variant rounded">ID: HP-110492</span>
+</div>
+<div class="mt-4 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Hospital / Lab</p>
+<p class="font-body-base text-body-base">St. Jude Medical Research Center</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Specialization</p>
+<p class="font-body-base text-body-base">Dermatopathology &amp; Cytology</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- System Info Card -->
+<section class="col-span-12 lg:col-span-4 bg-surface-container text-on-surface-variant p-6 rounded-sm border border-outline-variant flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary">info</span>
+<span class="font-label-caps text-label-caps uppercase">System Version</span>
+</div>
+<p class="font-mono-data text-mono-data text-on-surface">v2.4.1-Stable (Build 8829)</p>
+<p class="font-body-sm text-body-sm mt-2">Last updated: Oct 24, 2024</p>
+</div>
+<div class="mt-6 pt-6 border-t border-outline-variant">
+<p class="font-label-caps text-label-caps mb-2">Hardware Status</p>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<span class="font-mono-data text-mono-data text-on-surface">GPU Acceleration Active</span>
+</div>
+</div>
+</section>
+<!-- Magnification Presets -->
+<section class="col-span-12 bg-white border border-outline-variant p-6 rounded-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-4 uppercase">Magnification Presets</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- 4x -->
+<div class="border border-outline-variant p-4 rounded-sm hover:bg-surface-variant transition-colors cursor-pointer group">
+<div class="flex justify-between items-start mb-4">
+<span class="font-display-lg text-display-lg">4<span class="text-on-surface-variant text-xl">x</span></span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Scanning View</p>
+</div>
+<!-- 10x -->
+<div class="border border-outline-variant p-4 rounded-sm hover:bg-surface-variant transition-colors cursor-pointer group">
+<div class="flex justify-between items-start mb-4">
+<span class="font-display-lg text-display-lg">10<span class="text-on-surface-variant text-xl">x</span></span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Low Power</p>
+</div>
+<!-- 40x (DEFAULT) -->
+<div class="border-2 border-primary bg-primary-container/10 p-4 rounded-sm cursor-pointer relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-white text-[9px] px-2 py-0.5 font-bold uppercase tracking-widest">Default</div>
+<div class="flex justify-between items-start mb-4">
+<span class="font-display-lg text-display-lg text-primary">40<span class="text-primary text-xl">x</span></span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary font-bold">Diagnostic Power</p>
+</div>
+<!-- 100x -->
+<div class="border border-outline-variant p-4 rounded-sm hover:bg-surface-variant transition-colors cursor-pointer group">
+<div class="flex justify-between items-start mb-4">
+<span class="font-display-lg text-display-lg">100<span class="text-on-surface-variant text-xl">x</span></span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Oil Immersion</p>
+</div>
+</div>
+</section>
+<!-- Display Toggles & Database -->
+<section class="col-span-12 lg:col-span-6 bg-white border border-outline-variant p-6 rounded-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-6 uppercase">Interface &amp; Performance</h3>
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-body-base text-body-base font-bold">Interface Theme</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Use dark mode for low-light lab environments.</p>
+</div>
+<div class="w-12 h-6 bg-outline-variant rounded-full p-1 relative cursor-pointer">
+<div class="w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<p class="font-body-base text-body-base font-bold">Hardware Acceleration</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Use local GPU for WSI rendering (Recommended).</p>
+</div>
+<div class="w-12 h-6 bg-primary rounded-full p-1 flex justify-end cursor-pointer">
+<div class="w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="col-span-12 lg:col-span-6 bg-white border border-outline-variant p-6 rounded-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-4 uppercase">Data Management</h3>
+<div class="space-y-4">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">LOCAL DATABASE PATH</label>
+<div class="flex gap-2">
+<input class="flex-grow bg-surface-container border border-outline-variant px-3 py-2 font-mono-data text-mono-data rounded-sm focus:outline-none focus:border-primary transition-colors" type="text" value="C:/ProgramData/DOI_AI/local_db/v2/archives"/>
+<button class="bg-surface-container-highest px-4 border border-outline-variant rounded-sm flex items-center">
+<span class="material-symbols-outlined text-on-surface-variant">folder_open</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Storage must have at least 500GB free for slide caching.</p>
+</div>
+</div>
+</section>
+<!-- Footer Actions -->
+<footer class="col-span-12 flex justify-end gap-4 mt-8 pb-12">
+<button class="px-8 py-3 bg-surface-container-high border border-outline-variant text-on-surface font-label-caps text-label-caps rounded-sm hover:bg-surface-variant transition-colors">Reset Defaults</button>
+<button class="px-12 py-3 bg-primary text-white font-label-caps text-label-caps rounded-sm hover:opacity-90 active:scale-95 transition-all shadow-md">Save Configuration</button>
+</footer>
+</div>
+</div>
+</main>
+</body></html>
